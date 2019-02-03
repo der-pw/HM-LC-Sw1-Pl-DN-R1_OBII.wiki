@@ -92,7 +92,7 @@ Nun muss das überflüssige WLAN-Modul aus dem S26 ausgelötet und die neue Plat
 
 todo: Bild Antennenlage
 
-Nach dem Zusammenbau kann der Anlernvorgang durch langes Drücken der einzigen Taste gestartet werden. Die Anlernprozedur wird durch langsames Blinken der blauen LED angezeigt, der Erfolg durch schnelles Blinken.
+Nach dem Zusammenbau kann der Anlernvorgang durch langes Drücken der Taste "Reboot" gestartet werden. Die Anlernprozedur wird durch langsames Blinken der grünen LED (Link) angezeigt, der Erfolg durch schnelles Blinken.
 
 [Details zum S26 >>>](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_OBII/wiki/Details-zum-OBI-Zwischenstecker)
 
