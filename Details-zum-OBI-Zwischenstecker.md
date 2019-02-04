@@ -8,8 +8,8 @@ Es ist also möglich, das WiFi-Modul durch eine selbst entwickelte Platine auszu
 
 Funktion|ATmega|WROOM-02|Beschreibung
 --------|------|--------|------------
-LED-G   |GPIO 3| GPIO 12| Power LED
-LED-R   |GPIO 4| GPIO 13| Link LED
+LED-G   |GPIO 4| GPIO 12| Power LED
+LED-R   |GPIO 3| GPIO 13| Link LED
 S1      |GPIO 7| GPIO 5 | ON/OFF Button
 S1      |GPIO 8| RESET  | ist jetzt Config
 Relais  |GPIO 3| GPIO 4 | Schaltet das Relais
