@@ -94,7 +94,7 @@ todo: Bild Antennenlage
 
 Nach dem Zusammenbau kann der Anlernvorgang durch langes Drücken der Taste "Reboot" gestartet werden. Die Anlernprozedur wird durch langsames Blinken der grünen LED (Link) angezeigt, der Erfolg durch schnelles Blinken.
 
-[Details zum S26 >>>](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_OBII/wiki/Details-zum-OBI-Zwischenstecker)
+[Details zum OBI Zwischenstecker >>>](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_OBII/wiki/Details-zum-OBI-Zwischenstecker)
 
 ***
 _**Der Umbau erfordert Sachverstand im Umgang mit Geräten bei 230V Netzspannung! Bitte sei dir sicher, was du da tust und handele mit ausreichender Vorsicht! Ich übernehme keine Haftung und kümmere mich nicht um hinterbliebene Anverwandte. ;-)**_
