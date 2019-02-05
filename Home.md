@@ -23,8 +23,8 @@ Bauteil                  | Bestellnummer   | Anzahl | Kommentar
 C1, C2, C3               | X7R-G0603 100N  |   3    | -
 R1                       | RND 0603 1 10K  |   1    | -
 U1                       | ATMEGA 328P-AU  |   1    | -
-Stiftleiste für CC1101   | SL 1X20G 2,00   |   1    | optional, hilfreich zum Anschließen des ISP
-Buchsenleiste für CC1101 | MPE 156-1-032   |   1    | optional
+Stiftleiste für CC1101   | SL 1X20G 2,00   |   1    | zum Anschließen des ISP und CC1101
+Buchsenleiste für CC1101 | MPE 156-1-032   |   1    | zum Anschließen des ISP und CC1101
 
 [Bestellliste](https://www.reichelt.de/my/1555030) bei Reichelt.
 
