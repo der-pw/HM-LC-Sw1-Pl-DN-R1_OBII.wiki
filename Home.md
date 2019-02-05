@@ -2,7 +2,7 @@
 ## Achtung, Platine ist noch nicht getestet. Projekt befindet sich aktuell in der Evaluierungsphase!
 ### Umbau des [Sonoff S26 Zwischenstecker](https://www.itead.cc/sonoff-s26-wifi-smart-plug.html) zum HM-LC-Sw1-Pl-DN-R1_S26
 
-Die Idee stammt letztlich aus eine Anfrage im [Homematic-Forum](https://homematic-forum.de/forum/viewtopic.php?p=479302#p479302), den Zwischenstecker nativ in die 868MHz Infrastruktur von HM einzubinden.
+Die Idee stammt letztlich aus einer Anfrage im [Homematic-Forum](https://homematic-forum.de/forum/viewtopic.php?p=479302#p479302), den Zwischenstecker nativ in die 868MHz Infrastruktur von HM einzubinden.
 Da der kleinere OBI WiFi-Stecker schlecht verfügbar ist, bot es sich an, eben diesen Stecker umzubauen und durch eine selbst entwickelte Platine, bestückt mit ATmega und einem CC1101 Funkmodul auf der Basis von AskSin++ zu betreiben. 
 
 ***
