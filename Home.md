@@ -102,7 +102,7 @@ Nachdem die Kontakte von Lotresten befreit sind, kann die neue Platine eingelöt
 Aufgestecktes CC1101-Modul. Die Antenne kann noch fixiert werden.
 ![CC1101](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_OBII/blob/master/img/DSCF7966.jpg)
 
-Nach dem Zusammenbau kann der Anlernvorgang durch Drücken der Taste "Reboot" gestartet werden. Die Anlernprozedur wird durch langsames Blinken der grünen LED (Link) angezeigt, der Erfolg durch schnelles Blinken.
+Nach dem Zusammenbau des Gehäuses kann der Anlernvorgang durch Drücken der Taste "Reboot" gestartet werden. Die Anlernprozedur wird durch langsames Blinken der grünen LED (Link) angezeigt, der Erfolg durch schnelles Blinken.
 
 [Details zum OBI Zwischenstecker >>>](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_OBII/wiki/Details-zum-OBI-Zwischenstecker)
 
