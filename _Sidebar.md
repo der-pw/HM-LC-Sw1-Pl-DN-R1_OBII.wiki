@@ -7,7 +7,7 @@
 
 ***
 
-[Details zum S26](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_OBII/wiki/Details-zum-OBI-Zwischenstecker)
+[Details zum OBI Zwischenstecker](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_OBII/wiki/Details-zum-OBI-Zwischenstecker)
 * [Pinbelegung und Vergleich](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_OBII/wiki/Details-zum-OBI-Zwischenstecker#pinbelegung-und-vergleich)
 
 ***
