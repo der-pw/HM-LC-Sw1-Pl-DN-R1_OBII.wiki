@@ -93,7 +93,7 @@ Der Upload der Firmware erfolgt dann mit "Hochladen mit Programmer" <STRG+Umscha
 ### Zusammenbau
 
 Nun muss das überflüssige WLAN-Modul aus dem S26 ausgelötet werden.
-Es empfiehlt eine Heißluftstation und idealerweise sollte der Metalldeckel entfernt werden. Genau an der Stelle, an welcher der ESP8266-Chip sitzt befindet sich ein GND-Kontakt zur Hauptplatine, der so am besten durchwärmt wird.
+Es empfiehlt eine Heißluftstation und idealerweise sollte der Metalldeckel entfernt werden. Genau an der Stelle, an welcher der ESP8266-Chip sitzt, befindet sich ein GND-Kontakt zur Hauptplatine, der so am besten durchwärmt wird.
 ![PCB-Kontakte](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_OBII/master/img/PCB_Kontakte.jpg)
 
 Nachdem die Kontakte von Lotresten befreit sind, kann die neue Platine eingelötet werden. 
