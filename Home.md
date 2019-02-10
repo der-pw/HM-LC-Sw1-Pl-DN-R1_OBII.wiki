@@ -1,9 +1,9 @@
-# HM-LC-Sw1-Pl-DN-R1_S26
+# HM-LC-Sw1-Pl-DN-R1_OBII
 
-### Umbau des [Sonoff S26 Zwischenstecker](https://www.itead.cc/sonoff-s26-wifi-smart-plug.html) zum HM-LC-Sw1-Pl-DN-R1_S26
+### Umbau des [OBI WiFi Zwischenstecker](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko-2-stueck-weiss/p/4077673) zum HM-LC-Sw1-Pl-DN-R1_OBII
 
 Die Idee stammt letztlich aus einer Anfrage im [Homematic-Forum](https://homematic-forum.de/forum/viewtopic.php?p=479302#p479302), den Zwischenstecker nativ in die 868MHz Infrastruktur von HM einzubinden.
-Da der kleinere OBI WiFi-Stecker schlecht verfügbar ist, bot es sich an, eben diesen Stecker umzubauen und durch eine selbst entwickelte Platine, bestückt mit ATmega und einem CC1101 Funkmodul auf der Basis von AskSin++ zu betreiben. 
+Da der [kleinere OBI WiFi-Stecker](https://github.com/stan23/HM-LC-Sw1-Pl-DN-R1_OBI) schlecht verfügbar ist, bot es sich an, eben diesen Stecker umzubauen und durch eine selbst entwickelte Platine, bestückt mit ATmega und einem CC1101 Funkmodul auf der Basis von AskSin++ zu betreiben. 
 
 ***
 
