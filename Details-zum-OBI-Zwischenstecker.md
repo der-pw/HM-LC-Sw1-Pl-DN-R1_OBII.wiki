@@ -1,7 +1,7 @@
 ### Details-zum-OBI-Zwischenstecker
 
 Der OBI-Zwischenstecker besitzt als Funkmodul einen ESP8266 in [WROOM-02](https://www.espressif.com/en/products/hardware/esp-wroom-02/overview) Bauweise.
-Es ist also möglich, das WiFi-Modul durch eine selbst entwickelte Platine auszutauschen um den Stecker auf Basis von AskSin++ zu betreiben.
+Es ist also möglich, das WiFi-Modul durch eine selbst entwickelte Platine auszutauschen, um den Stecker auf Basis von AskSin++ zu betreiben.
 
  #### Pinbelegung und Vergleich
 ![Pinbelegung](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_OBII/master/img/Pinbelegung.jpg)
